@@ -40,15 +40,15 @@ export default function Navbar() {
                     </span>
                 </Link>
 
-                <nav className="hidden items-center gap-6 lg:flex">
+                <nav className="hidden items-center gap-4 lg:flex">
                     {links.map(([label, href]) => (
                         <Link
                             key={href}
                             href={href}
-                            className={`font-display text-sm font-semibold uppercase tracking-wider transition hover:text-safety ${
+                            className={`rounded-full px-4 py-2 font-display text-sm font-semibold uppercase tracking-wider transition ${
                                 isActive(href)
-                                    ? "text-safety"
-                                    : "text-slate-300"
+                                    ? "bg-safety/15 text-safety"
+                                    : "text-slate-300 hover:bg-white/5 hover:text-safety"
                             }`}
                         >
                             {label}
