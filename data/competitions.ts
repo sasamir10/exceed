@@ -1,6 +1,6 @@
-import type { Event } from "@/types";
+import type { Competition } from "@/types";
 
-export const events: Event[] = [
+export const competitions: Competition[] = [
     {
         slug: "truss-trial",
         title: "Truss Trial",
@@ -236,9 +236,9 @@ const posterImages: Record<string, string | null> = {
 };
 
 // Keep the sample competition calendar aligned with the December 2026 fest dates.
-events.forEach((event) => {
-    event.posterImage = posterImages[event.slug];
-    event.date = event.date.replace("February", "December");
-    event.shortDate = event.shortDate.replace("FEB", "DEC");
-    event.deadline = event.deadline.replace("February", "December");
+competitions.forEach((competition) => {
+    competition.posterImage = posterImages[competition.slug];
+    competition.date = competition.date.replace("February", "December");
+    competition.shortDate = competition.shortDate.replace("FEB", "DEC");
+    competition.deadline = competition.deadline.replace("February", "December");
 });

@@ -1,4 +1,4 @@
-export type Event = {
+export type Competition = {
     slug: string;
     title: string;
     code: string;

@@ -75,6 +75,23 @@ body {
     );
 }
 
+.hazard-move {
+    background-size: 33.941px 100%;
+    animation: hazard-slide 0.7s linear infinite;
+}
+
+@keyframes hazard-slide {
+    to {
+        background-position-x: -33.941px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .hazard-move {
+        animation: none;
+    }
+}
+
 .text-stroke {
     -webkit-text-stroke: 1px rgba(255, 255, 255, 0.5);
     color: transparent;
