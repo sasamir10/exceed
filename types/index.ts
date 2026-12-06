@@ -62,3 +62,14 @@ export type Announcement = {
     title: string;
     body: string;
 };
+
+export type FestEvent = {
+    title: string;
+    type: "Ceremony" | "Keynote" | "Talk" | "Panel" | "Workshop";
+    day: "DAY 01" | "DAY 02" | "DAY 03";
+    time: string;
+    venue: string;
+    speaker: string;
+    role: string;
+    description: string;
+};
