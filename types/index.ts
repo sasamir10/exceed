@@ -12,7 +12,10 @@ export type Competition = {
     fee: string;
     prize: string;
     deadline: string;
-    status: "Registration open" | "Abstracts open";
+    status:
+        | "Registration open"
+        | "Registration will be open"
+        | "Abstracts open";
     accent: string;
     registrationLink: string;
     rulebook: string;
