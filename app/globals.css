@@ -96,3 +96,38 @@ body {
     -webkit-text-stroke: 1px rgba(255, 255, 255, 0.5);
     color: transparent;
 }
+
+/* sponsors animation */
+.marquee-mask {
+    -webkit-mask-image: linear-gradient(
+        to right,
+        transparent,
+        #000 8%,
+        #000 92%,
+        transparent
+    );
+    mask-image: linear-gradient(
+        to right,
+        transparent,
+        #000 8%,
+        #000 92%,
+        transparent
+    );
+}
+
+.marquee-track {
+    animation: marquee-scroll 48s linear infinite;
+    will-change: transform;
+}
+
+@keyframes marquee-scroll {
+    to {
+        transform: translate3d(-50%, 0, 0);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .marquee-track {
+        animation: none;
+    }
+}

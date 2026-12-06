@@ -1,11 +1,9 @@
-import FeaturedCompetitions from "@/components/home/FeaturedCompetitions";
-import TimelinePreview from "@/components/home/TimelinePreview";
+import SponsorStrip from "@/components/home/SponsorStrip";
 
 export default function Home() {
     return (
-        <div className="pt-16">
-            <FeaturedCompetitions />
-            <TimelinePreview />
+        <div className="pt-24">
+            <SponsorStrip />
         </div>
     );
 }
