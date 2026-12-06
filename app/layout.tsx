@@ -1,6 +1,6 @@
 import Footer from "@/components/layout/Footer";
 import Navbar from "@/components/layout/Navbar";
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Barlow_Condensed, Inter } from "next/font/google";
 import "./globals.css";
 
@@ -21,6 +21,10 @@ export const metadata: Metadata = {
         template: "%s | ExCEEd 2026",
     },
     description: "Civil Engineering Fest 2026 — Design. Build. Conquer.",
+};
+
+export const viewport: Viewport = {
+    themeColor: "#0b1117",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

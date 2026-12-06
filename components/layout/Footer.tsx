@@ -21,8 +21,6 @@ export default function Footer() {
                     <div className="grid gap-2 text-sm text-slate-400">
                         <Link href="/competitions">Competitions</Link>
                         <Link href="/schedule">Schedule</Link>
-                        <Link href="/sponsors">Partners</Link>
-                        <Link href="/faqs">FAQs</Link>
                     </div>
                 </div>
 

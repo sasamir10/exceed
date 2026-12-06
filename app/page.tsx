@@ -7,7 +7,6 @@ import Hero from "@/components/home/Hero";
 import SponsorStrip from "@/components/home/SponsorStrip";
 import TimelinePreview from "@/components/home/TimelinePreview";
 import { gallery } from "@/data/gallery";
-import Link from "next/link";
 
 const stats: [value: string, label: string][] = [
     ["07", "COMPETITIONS"],
@@ -56,20 +55,9 @@ export default function Home() {
 
             <section className="blueprint py-24">
                 <div className="shell">
-                    <div className="flex items-end justify-between">
-                        <SectionTitle
-                            eyebrow="Site records"
-                            title="In the field"
-                        />
-                        <Link
-                            className="mb-10 text-sm font-bold uppercase text-safety"
-                            href="/gallery"
-                        >
-                            Open gallery →
-                        </Link>
-                    </div>
+                    <SectionTitle eyebrow="Site records" title="In the field" />
                     <div className="grid auto-rows-45 gap-3 md:grid-cols-3">
-                        {gallery.slice(0, 5).map((item, i) => (
+                        {gallery.map((item, i) => (
                             <div
                                 key={item.title}
                                 className={`relative overflow-hidden bg-linear-to-br ${item.gradient} ${
