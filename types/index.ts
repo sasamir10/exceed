@@ -73,3 +73,11 @@ export type FestEvent = {
     role: string;
     description: string;
 };
+
+export type AboutContent = {
+    intro: string[];
+    pillars: {
+        title: string;
+        copy: string;
+    }[];
+};
