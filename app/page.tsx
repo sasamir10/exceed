@@ -1,21 +1,13 @@
-import SectionTitle from "@/components/common/SectionTitle";
+import CompetitionCard from "@/components/common/CompetitionCard";
+import { competitions } from "@/data/competitions";
 
 export default function Home() {
     return (
         <section className="blueprint pb-24 pt-32">
-            <div className="shell">
-                <SectionTitle
-                    eyebrow="The brief"
-                    title="Built for people who build the world"
-                    copy="Civil Engineering Fest 2026 brings future engineers out of the classroom."
-                />
-                <SectionTitle eyebrow="Field notes" title="Without copy" />
-                <SectionTitle
-                    eyebrow="Centered"
-                    title="Center aligned"
-                    copy="This one is centered."
-                    align="center"
-                />
+            <div className="shell grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+                {competitions.slice(0, 3).map((c) => (
+                    <CompetitionCard key={c.slug} competition={c} />
+                ))}
             </div>
         </section>
     );
